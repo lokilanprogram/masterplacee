@@ -1,0 +1,21 @@
+# Node / frontend
+node_modules/
+dist/
+build/
+
+# PHP / Laravel
+vendor/
+storage/logs/
+storage/framework/cache/
+storage/framework/sessions/
+storage/framework/views/
+
+# IDE / system
+.idea/
+.vscode/
+.DS_Store
+
+# Env files
+.env
+.env.local
+.env.*
